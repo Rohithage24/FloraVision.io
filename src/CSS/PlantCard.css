@@ -1,0 +1,109 @@
+.plant-card-wrapper {
+    position: relative;
+    width: 450px;
+    margin-top: 120px;
+}
+
+.hero-plant-card {
+    width: 450px;
+    height: 480px;
+    padding: 28px;
+    padding-top: 170px;
+    position: relative;
+    overflow: visible;
+
+    clip-path: path("M 60 0 Q 135 0 190 16 Q 225 28 260 16 Q 315 0 390 0 Q 450 0 450 60 L 450 420 Q 450 480 390 480 L 60 480 Q 0 480 0 420 L 0 60 Q 0 0 60 0 Z");
+
+    transition: 0.3s ease;
+}
+
+.hero-plant-card:hover {
+    transform: translateY(-8px);
+}
+
+.plant-image-box {
+    width: 380px;
+    height: 380px;
+    position: absolute;
+    top: -130px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.plant-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: 0.4s ease;
+}
+
+.hero-plant-card:hover .plant-image-box img {
+    transform: scale(1.05);
+}
+
+.plant-mid-card,
+.mid-card {
+    position: relative;
+    top: 80px;
+}
+
+.plant-card-tag {
+    font-size: 13px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.6);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.plant-card-name {
+    font-size: 30px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.plant-card-desc {
+    font-size: 15px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 24px;
+}
+
+.plant-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.plant-price {
+    font-size: 30px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.plant-card-dots {
+    justify-self: center;
+    display: flex;
+    gap: 8px;
+    margin-top: 100px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transition: 0.3s ease;
+}
+
+.dot.active {
+    background: #ffffff;
+    width: 24px;
+    border-radius: 4px;
+}

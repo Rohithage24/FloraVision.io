@@ -1,0 +1,130 @@
+/* Navbar.css */
+.flora-navbar {
+  background: rgba(15, 20, 15, 0.95) !important;
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(100, 180, 80, 0.15);
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1050;
+}
+
+.flora-brand {
+  font-family: Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff !important;
+  letter-spacing: -0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.flora-brand .brand-icon {
+ 
+  font-size: 1.4rem;
+  filter: drop-shadow(0 0 8px rgba(120, 210, 80, 0.6));
+}
+
+.flora-nav-link {
+  color: rgba(220, 230, 215, 0.8) !important;
+  font-family: Arial, sans-serif;
+  font-size: 0.88rem;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+  padding: 6px 14px !important;
+  transition: color 0.25s ease;
+  position: relative;
+}
+
+.flora-nav-link:hover {
+  color: #8ecc5a !important;
+}
+
+.flora-nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 14px;
+  right: 14px;
+  height: 1px;
+  background: #8ecc5a;
+  transform: scaleX(0);
+  transition: transform 0.25s ease;
+}
+
+.flora-nav-link:hover::after {
+  transform: scaleX(1);
+}
+
+.flora-dropdown .dropdown-toggle::after {
+  border-color: rgba(220, 230, 215, 0.6) transparent transparent;
+}
+
+.flora-dropdown-menu {
+  background: rgba(18, 25, 18, 0.97);
+  border: 1px solid rgba(100, 180, 80, 0.2);
+  border-radius: 10px;
+  padding: 8px 0;
+  margin-top: 8px !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.flora-dropdown-menu .dropdown-item {
+  color: rgba(220, 230, 215, 0.75);
+  font-family: Arial, sans-serif;
+  font-size: 0.85rem;
+  padding: 8px 20px;
+  transition: all 0.2s;
+}
+
+.flora-dropdown-menu .dropdown-item:hover {
+  background: rgba(142, 204, 90, 0.12);
+  color: #8ecc5a;
+}
+
+.navbar-icons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-icon-btn {
+  background: none;
+  border: none;
+  color: rgba(220, 230, 215, 0.75);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: color 0.25s;
+  padding: 4px;
+  position: relative;
+}
+
+.nav-icon-btn:hover {
+  color: #8ecc5a;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  background: #8ecc5a;
+  color: #0f140f;
+  font-size: 0.6rem;
+  font-weight: 700;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-toggler {
+  border: 1px solid rgba(100, 180, 80, 0.3) !important;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
