@@ -42,7 +42,7 @@ const Footer = () => {
           </a>
         </div>
 
-        {/* Subscribe Section */}
+
         <div className='col-md-4 '>
           <div className='footer-heading'>For Every Update.</div>
 

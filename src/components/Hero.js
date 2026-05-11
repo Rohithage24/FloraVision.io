@@ -8,7 +8,7 @@ const Hero = () => {
     <section className='section'>
       <div className='container position-relative'>
         <div className='row align-items-center g-5'>
-          {/* ── Left Column ── */}
+
           <div className='col-lg-6'>
             <span className='hero-badge'>🌱 Nature Reimagined</span>
 
@@ -19,7 +19,7 @@ const Hero = () => {
               natural environment and its essential role in sustaining life.
             </p>
 
-            {/* CTA Buttons */}
+   
             <div className='hero-cta-group'>
               <ButtonDis nameBut='Buy Now' />
               <button className='btn-flora-ghost'>
@@ -28,7 +28,6 @@ const Hero = () => {
               </button>
             </div>
 
-            {/* Review Card */}
             <div className='hero-review-card glass-effect'>
               <div className='reviewer-avatar'>RH</div>
               <div>
@@ -42,10 +41,10 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* ── Right Column — Featured Plant Card ── */}
+
           <div className='col-lg-6 d-flex justify-content-center justify-content-lg-end'>
             <div className='plant-card-wrapper'>
-              {/* Image floats ABOVE the card, outside clip-path */}
+  
               <div className='plant-image-box'>
                 <img src={PlantImage1} alt='Plant' />
               </div>

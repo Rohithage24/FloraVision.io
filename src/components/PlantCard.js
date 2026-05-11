@@ -7,7 +7,6 @@ const PlantCard = ({ plant }) => {
   return (
    <div className="plant-card-wrapper">
 
-    {/* Image floats ABOVE the card, outside clip-path */}
     <div className="plant-image-box">
         <img src={plant.image} alt={plant.name} />
     </div>
