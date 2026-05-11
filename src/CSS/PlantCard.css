@@ -1,20 +1,22 @@
 .plant-card-wrapper {
     position: relative;
-    width: 450px;
-    margin-top: 120px;
+    width: 320px;
+    margin: 20px;
+    margin-top: 80px; 
 }
 
 .hero-plant-card {
-    width: 450px;
-    height: 480px;
-    padding: 28px;
-    padding-top: 170px;
+    width: 320px;
+    height: 420px;
+    padding: 22px;
+    padding-top: 160px; 
     position: relative;
     overflow: visible;
 
-    clip-path: path("M 60 0 Q 135 0 190 16 Q 225 28 260 16 Q 315 0 390 0 Q 450 0 450 60 L 450 420 Q 450 480 390 480 L 60 480 Q 0 480 0 420 L 0 60 Q 0 0 60 0 Z");
+    clip-path: path("M 45 0 Q 95 0 135 12 Q 160 22 185 12 Q 225 0 275 0 Q 320 0 320 45 L 320 405 Q 320 450 275 450 L 45 450 Q 0 450 0 405 L 0 45 Q 0 0 45 0 Z");
 
     transition: 0.3s ease;
+    border-radius: 30px;
 }
 
 .hero-plant-card:hover {
@@ -22,10 +24,10 @@
 }
 
 .plant-image-box {
-    width: 380px;
-    height: 380px;
+    width: 260px;
+    height: 260px;
     position: absolute;
-    top: -130px;
+    top: -90px;         
     left: 50%;
     transform: translateX(-50%);
     display: flex;
@@ -43,26 +45,15 @@
 }
 
 .hero-plant-card:hover .plant-image-box img {
-    transform: scale(1.05);
+    transform: translateX(-50%) scale(1.05);
 }
 
-.plant-mid-card,
-.mid-card {
+.plant-mid-card {
     position: relative;
-    top: 80px;
-}
-
-.plant-card-tag {
-    font-size: 13px;
-    font-weight: 500;
-    color: rgba(255, 255, 255, 0.6);
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    margin-bottom: 10px;
 }
 
 .plant-card-name {
-    font-size: 30px;
+    font-size: 28px;
     font-weight: 600;
     color: white;
     margin-bottom: 10px;
@@ -70,9 +61,9 @@
 
 .plant-card-desc {
     font-size: 15px;
-    line-height: 1.5;
+    line-height: 1.4;
     color: rgba(255, 255, 255, 0.7);
-    margin-bottom: 24px;
+    margin-bottom: 22px;
 }
 
 .plant-card-bottom {
@@ -82,7 +73,7 @@
 }
 
 .plant-price {
-    font-size: 30px;
+    font-size: 28px;
     font-weight: 600;
     color: #ffffff;
 }
@@ -91,7 +82,7 @@
     justify-self: center;
     display: flex;
     gap: 8px;
-    margin-top: 100px;
+    margin-top: 40px;
 }
 
 .dot {
